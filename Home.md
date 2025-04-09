@@ -25,23 +25,29 @@ Guardians of Tomorrow is a mod for Sentinels of the Multiverse: The Videogame, i
 * Ludramor
 * The Smiler
 
+# Next Release:
+The next release is expected to add the following content:
+* Angler and Cathain will be playable heroes with cutouts and character card art.
+* All nemesis icons currently in the game will be revamped to the new style, and all heroes in the game will have nemesis icons. Villains will not have new nemesis icons even if their expected icons do not match any heroes.
+* Ninetails will have full cutouts and redone character card art.
+
 # Planned Content:
 Long term plans break the mod into several "expansions," however content in specific expansions may not be completed consecutively, depending on which decks come together first, and the mod will still be a single whole. Art especially will be a slow process, with my current goal to finish character cards and cutouts for all new heroes and villains as I make them and to gradually go back and add or redo the ones for old heroes before going deep into non-character card art. Environments will likely be the last decks I make.
 
 ## Expansion 1: Guardians of Tomorrow:
 ### 4 heroes:
-* Argus: Needs minor tweaks and art.
-* Hoplite: Needs art.
-* Scale: Needs full rework and art.
-* Starstone: Needs art.
+* Argus
+* Hoplite
+* Scale
+* Starstone
 ### 4 villains:
-* Deluge: Needs art.
-* Eidolon: Needs minor tweaks and art.
-* The Hatter: Needs art.
-* Legion: Needs minor tweaks and art.
+* Deluge
+* Eidolon
+* The Hatter
+* Legion
 ### 2 environments:
-* The Cillian Belt: Incomplete
-* Green Creek: Incomplete
+* The Cillian Belt
+* Green Creek
 ### 4 hero variants:
 * Guardians of Tomorrow Argus
 * Guardians of Tomorrow Hoplite
@@ -50,12 +56,12 @@ Long term plans break the mod into several "expansions," however content in spec
 
 ## Expansion 2: Bureau Arcanum:
 ### 3 heroes:
-* Chance: Good on basic art.
-* Heartbeat: Needs art.
-* Ninetails: basic art coming soon.
+* Chance
+* Heartbeat
+* Ninetails
 ### 2 villains:
-* Kumiho: Needs art.
-* The Mourning Code: Incomplete
+* Kumiho
+* The Mourning Code
 ### 2 environments:
 * Castle Venburg
 * The Paths Behind the Mirror
@@ -68,14 +74,14 @@ Long term plans break the mod into several "expansions," however content in spec
 ## Expansion 3: The Hunters:
 ### 4 heroes:
 * Angler: Coming Soon
-* Arsenal: Needs art.
+* Arsenal
 * Cathain: Coming Soon
-* Nyctophobia: Needs minor tweaks and art.
+* Nyctophobia
 ### 4 villains:
-* Abhartach: Incomplete
-* Charybdis: Incomplete
-* Dr. Echidna: Incomplete
-* The Smiler: Needs art
+* Abhartach
+* Charybdis
+* Dr. Echidna
+* The Smiler
 ### 3 environments:
 * Black Heart Speakeasy
 * The Dina Born
@@ -87,12 +93,12 @@ Long term plans break the mod into several "expansions," however content in spec
 
 ## Expansion 4: 1889:
 ### 4 heroes:
-* Apotropaia: Incomplete
-* The Gunslinger: Incomplete
-* Lazarus: Incomplete
-* Sherlock and Watson: Incomplete
+* Apotropaia
+* The Gunslinger
+* Lazarus
+* Sherlock and Watson
 ### 1 villain:
-* Archdrake: Incomplete
+* Archdrake
 ### 6 hero variants:
 * Apotropaia: Dragon Champion
 * Argus: 1889
@@ -105,11 +111,11 @@ Long term plans break the mod into several "expansions," however content in spec
 
 ## Expansion 5: To the Stars:
 ### 2 heroes:
-* Instant: Incomplete
-* Spore: Incomplete
+* Instant
+* Spore
 ### 2 villains:
-* The Locusts: Incomplete
-* Ludramor: Needs art.
+* The Locusts
+* Ludramor
 ### 3 hero variants:
 * Scale: Final Balancer
 * Spore: Seed of Vengeance
@@ -118,10 +124,10 @@ Long term plans break the mod into several "expansions," however content in spec
 ## Expansion 6: Beginning of the End:
 ### 2 heroes:
 * Price: Needs art.
-* The Reverse Engineer: Needs art.
+* The Reverse Engineer
 ### 2 villains:
-* The Last Monster Hunter: Needs art.
-* The Shadow Bride: Incomplete.
+* The Last Monster Hunter
+* The Shadow Bride
 ### 1 environment:
 * The Arena of Ages
 ### 8 hero variants:
