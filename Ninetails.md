@@ -1,6 +1,3 @@
-
-![Ninetails_Character_Wiki_Size](https://github.com/user-attachments/assets/c1e5eacd-b4c9-428b-b88f-774f8c1c66e7)
-
 Jade Fisher is Hoplite's sister and a frequent ally to the Guardians of Tomorrow. In revenge for an earlier defeat, the villain Kumiho sought to take revenge on the Guardians by stealing Jade's soul and cursing her to become a monstrous, predatory fox. Struggling against her new nature, she entreated her brother and his friends for help, and they set out on an expedition into the fae realm of the Paths behind the Mirror to recover Jade's lost soul. After escaping with the stolen soul and sealing the way against Kumiho once more, Jade joined the Guardians of Tomorrow, taking the hero name Ninetails and using her newfound powers and scientific mind for good.
 After her powers grew out of control during a battle against the alien mining mogul Ludramor, Jade received an invitation to join the secretive Bureau Arcanum, who could teach her how to wield her magic and study its nature. She took it, leaving the Guardians and joining that organization as a member of its field team.
 
