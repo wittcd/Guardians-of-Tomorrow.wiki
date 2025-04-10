@@ -23,6 +23,7 @@ Ghosts can be preserved by not overusing their abilities or immediately expended
 Burning Whisper can be stacked multiple times for extra bonus damage, but that also increases the negative effect.
 
 Spirit Visions' power can be useful even if you don't have a ghost in the trash, so long as you discard one from your hand when you use it.
+
 A single Fox Echo or the use of Fox Marble can sustain 1 discard per turn; in some less aggressive environments this can be enough to keep Jade's Collar available to protect against environment threats while still leaving Ninetails enough cards to use on her turn.
 
 When Predatory Nature comes into play, you have a few options. Leaving it in play will deal recurring damage to Ninetails' allies, but the redirection immunity can be very valuable against some villains. If you want to get rid of it and can't find a low-health target to feed to it, you can sacrifice one of your Ghosts. Alternately, Assert Humanity and Spirit of Deception both can destroy Predatory Nature prematurely, or you can sacrifice it to a villain card that destroys ongoings. Remember that as the game goes on and your deck shrinks, Predatory Nature will come back more quickly if it is fed.
