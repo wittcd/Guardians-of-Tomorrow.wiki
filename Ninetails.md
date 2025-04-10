@@ -18,7 +18,7 @@ Complexity: 2
 ## General
 Ninetails wields a wide array of different magical powers, from throwing fire to redirecting attacks to summoning ghosts. Her specialties depend on which variant you use.
  
-Ghosts can be preserved by doing the minimum amount possible or immediately expended for extra gain. Generally, you want to sacrifice Twisting Cinders quickly, keep Fox Echoes alive as long as possible, and only ever play a Spirit of Deception if you intend to sacrifice it that turn.
+Ghosts can be preserved by not overusing their abilities or immediately expended for extra gain. Generally, you want to sacrifice Twisting Cinders quickly, keep Fox Echoes alive as long as possible, and only ever play a Spirit of Deception if you intend to sacrifice it that turn.
 
 Burning Whisper can be stacked multiple times for extra bonus damage, but that also increases the negative effect.
 
