@@ -8,7 +8,7 @@ Guardians of Tomorrow is a mod for Sentinels of the Multiverse: The Videogame, i
 * Chance
 * Heartbeat
 * Hoplite
-* Ninetails
+* [Ninetails](https://github.com/wittcd/Guardians-of-Tomorrow/wiki/Ninetails)
 * Nyctophobia
 * Price
 * The Reverse Engineer
