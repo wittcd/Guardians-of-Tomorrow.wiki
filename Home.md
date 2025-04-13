@@ -123,7 +123,7 @@ Long term plans break the mod into several "expansions," however content in spec
 
 ## Expansion 6: Beginning of the End:
 ### 2 heroes:
-* Price: Needs art.
+* Price
 * The Reverse Engineer
 ### 2 villains:
 * The Last Monster Hunter
