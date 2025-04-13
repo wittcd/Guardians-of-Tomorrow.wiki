@@ -107,7 +107,7 @@ Long term plans break the mod into several "expansions," however content in spec
 * Ninetails: 1889
 * Nyctophobia: 1889
 ### 1 villain variant:
-* The Ripper: Incomplete
+* The Ripper
 
 ## Expansion 5: To the Stars:
 ### 2 heroes:
