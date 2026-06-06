@@ -30,6 +30,7 @@ The next release is expected to add the following content:
 * Angler and Cathain will be playable heroes with cutouts and character card art.
 * All nemesis icons currently in the game will be revamped to the new style, and all heroes in the game will have nemesis icons. Villains will not have new nemesis icons even if their expected icons do not match any heroes.
 * Ninetails will have full cutouts and redone character card art.
+* The mod title will be correctly updated to "Cornerstone Comics." The Guardians aren't the only game in town anymore.
 
 # Planned Content:
 Long term plans break the mod into several "expansions," however content in specific expansions may not be completed consecutively, depending on which decks come together first, and the mod will still be a single whole. Art especially will be a slow process, with my current goal to finish character cards and cutouts for all new heroes and villains as I make them and to gradually go back and add or redo the ones for old heroes before going deep into non-character card art. Environments will likely be the last decks I make.
